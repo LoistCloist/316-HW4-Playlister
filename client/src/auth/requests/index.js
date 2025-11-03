@@ -26,19 +26,19 @@ async function api(endpoint, options = {}) {
         headers: { 'Content-Type': 'application/json' },
         ...options,
     });
+
+    // mimicing Axios response structure: { status, data } to make sure it works seamlessly???
+    if (!response.ok) {
+        throw new Error(`HTTP error status code: ${response.status}`);
+    }
+
     // Pase json so that it can be used like axios.
     let data;
     try {
         const text = await response.text();
         data = text ? JSON.parse(text) : {};
     } catch (e) {
-        // If response is not valid JSON, use status text
         data = { errorMessage: response.statusText || 'An error occurred' };
-    }
-    
-    // Mimic Axios response structure: { status, data }
-    if (!response.ok) {
-        throw new Error(`HTTP error status code: ${response.status}`);
     }
     
     return {
