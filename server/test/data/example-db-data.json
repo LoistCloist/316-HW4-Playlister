@@ -25,8 +25,9 @@
             "email": "heinzarni.aung@stonybrook.edu",
             "passwordHash": "$2a$10$dPEwsAVi1ojv2RfxxTpZjuKSAbep7zEKb5myegm.ATbQ4sJk4agGu",
             "playlists": [
-                "68f526c5ec1ea2ad00a6faf0",
-                "68f526c6ec1ea2ad00a6faf8"
+                "6908d829f805792290a2b7b1",
+                "6908d829f805792290a2b7b2",
+                "6908dbb19597442288597f6a"
             ]
         }
     ],
@@ -472,6 +473,139 @@
                 "year": 1968,
                 "youTubeId": "0tD8f5AJR24"
             }
+            ]
+        },
+        {
+            "_id": "6908dbb19597442288597f6a",
+            "ownerEmail": "heinzarni.aung@stonybrook.edu",
+            "name": "Interesting/Unusual Songs",
+            "songs": [
+                {
+                    "title": "Bounce",
+                    "artist": "Mj Flo",
+                    "year": 2023,
+                    "youTubeId": "8b3JvjxuKrs"
+                },
+                {
+                    "title": "Ozeba",
+                    "artist": "Rema",
+                    "year": 2024,
+                    "youTubeId": "CAyD5xr1yGY"
+                },
+                {
+                    "title": "Incredible",
+                    "artist": "M-Beat",
+                    "year": 1994,
+                    "youTubeId": "O7TklQTeuSE"
+                },
+                {
+                    "title": "eat, sleep, slay, 🔁",
+                    "artist": "horsegiirL",
+                    "year": 2024,
+                    "youTubeId": "CfOYq4Dv4CQ"
+                },
+                {
+                    "title": "Toilet",
+                    "artist": "Clown Core",
+                    "year": 2018,
+                    "youTubeId": "frZAL0YRDJ0"
+                },
+                {
+                    "title": "Noid",
+                    "artist": "Tyler, The Creator",
+                    "year": 2024,
+                    "youTubeId": "Qer3lwd5hyA"
+                },
+                {
+                    "title": "Tamale",
+                    "artist": "Tyler, The Creator",
+                    "year": 2013,
+                    "youTubeId": "OxlJLz9M8hQ"
+                },
+                {
+                    "title": "The Great Gig in the Sky",
+                    "artist": "Pink Floyd",
+                    "year": 1973,
+                    "youTubeId": "T13se_2A7c8"
+                },
+                {
+                    "title": "FOP (Nola Bounce Remix)",
+                    "artist": "RaeSam",
+                    "year": 2024,
+                    "youTubeId": "ye280fyxlgo"
+                },
+                {
+                    "title": "Just a Friend",
+                    "artist": "Biz Markie",
+                    "year": 1989,
+                    "youTubeId": "9aofoBrFNdg"
+                },
+                {
+                    "title": "Starless",
+                    "artist": "King Crimson",
+                    "year": 1974,
+                    "youTubeId": "OfR6_V91fG8"
+                },
+                {
+                    "title": "Rock Lobster",
+                    "artist": "The B-52's",
+                    "year": 1978,
+                    "youTubeId": "vz65vonktMA"
+                },
+                {
+                    "title": "Hawaii",
+                    "artist": "The Strokes",
+                    "year": 2005,
+                    "youTubeId": "ZSSfcjAfC9w"
+                },
+                {
+                    "title": "You Get What You Give",
+                    "artist": "New Radicals",
+                    "year": 1998,
+                    "youTubeId": "DL7-CKirWZE"
+                },
+                {
+                    "title": "Scotty Doesn't Know",
+                    "artist": "Lustra",
+                    "year": 2004,
+                    "youTubeId": "lcEkS9tcIjg"
+                },
+                {
+                    "title": "The Way You Move",
+                    "artist": "Outkast feat. Sleepy Brown",
+                    "year": 2003,
+                    "youTubeId": "schL0jZKCA8"
+                },
+                {
+                    "title": "Cupid Shuffle",
+                    "artist": "Cupid",
+                    "year": 2007,
+                    "youTubeId": "uPna1dIeUHQ"
+                },
+                {
+                    "title": "Play That Funky Music",
+                    "artist": "Wild Cherry",
+                    "year": 1976,
+                    "youTubeId": "JTvlujbJ5vg"
+                },
+                {
+                    "title": "Canned Heat",
+                    "artist": "Jamiroquai",
+                    "year": 1999,
+                    "youTubeId": "vE4VlA_9OrI"
+                },
+                {
+                    "title": "DARE",
+                    "artist": "Gorillaz",
+                    "year": 2005,
+                    "youTubeId": "uAOR6ib95kQ"
+                },
+                {
+                    "title": "Rhinestone Eyes",
+                    "artist": "Gorillaz",
+                    "year": 2010,
+                    "youTubeId": "yYDmaexVHic"
+                }
             ]
         }
     ]
