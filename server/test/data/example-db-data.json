@@ -6,8 +6,8 @@
             "email": "joe@shmo.com",
             "passwordHash": "$2a$10$dPEwsAVi1ojv2RfxxTpZjuKSAbep7zEKb5myegm.ATbQ4sJk4agGu",
             "playlists": [
-                "68f524b611e0f3901871f164",
-                "68f526c1ec1ea2ad00a6fae0"
+                "6908d829f805792290a2b7b1",
+                "6908d829f805792290a2b7b2"
             ]
         },
         {
@@ -17,6 +17,16 @@
             "passwordHash": "$2a$10$dPEwsAVi1ojv2RfxxTpZjuKSAbep7zEKb5myegm.ATbQ4sJk4agGu",
             "playlists": [
                 "68f526c4ec1ea2ad00a6fae8"
+            ]
+        },
+        {
+            "firstName": "Hein Zarni",
+            "lastName": "Aung",
+            "email": "heinzarni.aung@stonybrook.edu",
+            "passwordHash": "$2a$10$dPEwsAVi1ojv2RfxxTpZjuKSAbep7zEKb5myegm.ATbQ4sJk4agGu",
+            "playlists": [
+                "68f526c5ec1ea2ad00a6faf0",
+                "68f526c6ec1ea2ad00a6faf8"
             ]
         }
     ],
@@ -208,6 +218,260 @@
                     "year": 1979,
                     "youTubeId": "uEK9oK02D1M"
                 }
+            ]
+        },
+        {
+            "_id": "6908d829f805792290a2b7b1",
+            "ownerEmail": "heinzarni.aung@stonybrook.edu",
+            "name": "Old Songs I Like",
+            "songs": [
+                {
+                    "title": "Sunshine of Your Love",
+                    "artist": "Cream",
+                    "year": 1967,
+                    "youTubeId": "y_u1eu6Lpds"
+                },
+                {
+                    "title": "I Want You",
+                    "artist": "Marvin Gaye",
+                    "year": 1976,
+                    "youTubeId": "gjRLbzxz_3Y"
+                },
+                {
+                    "title": "The Chain",
+                    "artist": "Fleetwood Mac",
+                    "year": 1977,
+                    "youTubeId": "xwTPvcPYaOo"
+                },
+                {
+                    "title": "Jungle Boogie",
+                    "artist": "Kool & The Gang",
+                    "year": 1973,
+                    "youTubeId": "QGKiC2suCHQ"
+                },
+                {
+                    "title": "Spooky",
+                    "artist": "Dusty Springfield",
+                    "year": 1968,
+                    "youTubeId": "5QT1HjKXvT4"
+                },
+                {
+                    "title": "Let's Stay Together",
+                    "artist": "Al Green",
+                    "year": 1971,
+                    "youTubeId": "XXx6RDzR6eM"
+                },
+                {
+                    "title": "I'm Not in Love",
+                    "artist": "10cc",
+                    "year": 1975,
+                    "youTubeId": "STugQ0X1NoI"
+                },
+                {
+                    "title": "Brandy (You're a fine girl)",
+                    "artist": "Looking Glass",
+                    "year": 1972,
+                    "youTubeId": "DVx8L7a3MuE"
+                },
+                {
+                    "title": "P.Y.T. (Pretty Young Thing)",
+                    "artist": "Michael Jackson",
+                    "year": 1983,
+                    "youTubeId": "1ZZQuj6htF4"
+                },
+                {
+                    "title": "Ladyfingers",
+                    "artist": "Herb Alpert & The Tijuana Brass",
+                    "year": 1965,
+                    "youTubeId": "FNLf4Dhh-WA"
+                },
+                {
+                    "title": "That's Life",
+                    "artist": "Frank Sinatra",
+                    "year": 1966,
+                    "youTubeId": "UCENTf_LWYA"
+                },
+                {
+                    "title": "Come Together",
+                    "artist": "The Beatles",
+                    "year": 1969,
+                    "youTubeId": "45cYwDMibGo"
+                },
+                {
+                    "title": "Time in a Bottle",
+                    "artist": "Jim Croce",
+                    "year": 1973,
+                    "youTubeId": "Q29sOLG8xGE"
+                },
+                {
+                    "title": "Movin' Out (Anthony's Song)",
+                    "artist": "Billy Joel",
+                    "year": 1977,
+                    "youTubeId": "cJtL8vWNZ4o"
+                },
+                {
+                    "title": "If You Don't Want My Love",
+                    "artist": "Jalen Ngonda",
+                    "year": 2023,
+                    "youTubeId": "B6AHb9W_LkM"
+                },
+                {
+                    "title": "Tired of Being Alone",
+                    "artist": "Al Green",
+                    "year": 1971,
+                    "youTubeId": "7ll7ocQbH_k"
+                },
+                {
+                    "title": "House of the Rising Sun",
+                    "artist": "The Animals",
+                    "year": 1964,
+                    "youTubeId": "N4bFqW_eu2I"
+                },
+                {
+                    "title": "Operator (That's Not The Way It Feels)",
+                    "artist": "Jim Croce",
+                    "year": 1972,
+                    "youTubeId": "7KfI7m8zQ58"
+                },
+                {
+                    "title": "Ventura Highway",
+                    "artist": "America",
+                    "year": 1972,
+                    "youTubeId": "0IvatagnV_M"
+                },
+                {
+                    "title": "Dirty Work",
+                    "artist": "Steely Dan",
+                    "year": 1972,
+                    "youTubeId": "kR5Ki6jjPaY"
+                }
+            ]
+        },
+        {
+            "_id": "6908d829f805792290a2b7b2",
+            "ownerEmail": "heinzarni.aung@stonybrook.edu",
+            "name": "My Favorite Songs",
+            "songs": [
+            {
+                "title": "I Bet You Look Good on the Dancefloor",
+                "artist": "Arctic Monkeys",
+                "year": 2005,
+                "youTubeId": "CYpn8yUnX_c"
+            },
+            {
+                "title": "Ocean Prime",
+                "artist": "King Crimson",
+                "year": 1974,
+                "youTubeId": "ZKxxWFulrak"
+            },
+            {
+                "title": "Von Dutch",
+                "artist": "Morrissey",
+                "year": 1997,
+                "youTubeId": "cwZ1L_0QLjw"
+            },
+            {
+                "title": "Lose Your Cool",
+                "artist": "Kocham",
+                "year": 2024,
+                "youTubeId": "k16ELtiVekM"
+            },
+            {
+                "title": "Treehome95",
+                "artist": "Tyler, The Creator",
+                "year": 2013,
+                "youTubeId": "kpVpEnP7ELM"
+            },
+            {
+                "title": "Sabotage",
+                "artist": "Beastie Boys",
+                "year": 1994,
+                "youTubeId": "z5rRZdiu1UE"
+            },
+            {
+                "title": "Right Back Where We Started From",
+                "artist": "Maxine Nightingale",
+                "year": 1975,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "This Place Sucks",
+                "artist": "The Queers",
+                "year": 1993,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Nangs",
+                "artist": "Tame Impala",
+                "year": 2015,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Plastic Beach",
+                "artist": "Gorillaz",
+                "year": 2010,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Count Me Out",
+                "artist": "Kendrick Lamar",
+                "year": 2022,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Still Beating",
+                "artist": "Mac DeMarco",
+                "year": 2017,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Salad Days",
+                "artist": "Mac DeMarco",
+                "year": 2014,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Vienna",
+                "artist": "Billy Joel",
+                "year": 1977,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "No Other Heart",
+                "artist": "Mac DeMarco",
+                "year": 2015,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Changes",
+                "artist": "David Bowie",
+                "year": 1971,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Watching Him Fade Away",
+                "artist": "Mac DeMarco",
+                "year": 2017,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "Moonlight on the River",
+                "artist": "Mac DeMarco",
+                "year": 2017,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "heart pt.6",
+                "artist": "Kendrick Lamar",
+                "year": 2022,
+                "youTubeId": "0tD8f5AJR24"
+            },
+            {
+                "title": "I Heard It Through The Grapevine",
+                "artist": "Marvin Gaye",
+                "year": 1968,
+                "youTubeId": "0tD8f5AJR24"
+            }
             ]
         }
     ]
