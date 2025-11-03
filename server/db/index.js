@@ -1,15 +1,15 @@
+const dotenv = require('dotenv');
+dotenv.config({ path: __dirname + '/../../.env' });
 
-const mongoose = require('mongoose')
-const dotenv = require('dotenv')
-dotenv.config();
+const CHOSEN_DB = process.env.DBTYPE;
 
-mongoose
-    .connect(process.env.DB_CONNECT, { useNewUrlParser: true })
-    .catch(e => {
-        console.error('Connection error', e.message)
-    })
+let CHOSEN_DB_MANAGER;
+if (CHOSEN_DB === 'mongodb') {
+    CHOSEN_DB_MANAGER = require('./mongodb');
+} else if (CHOSEN_DB === 'postgresql') {
+    CHOSEN_DB_MANAGER = require('./postgresql');
+} else {
+    throw new Error(`Invalid database type: ${CHOSEN_DB}`);
+}
 
-const db = mongoose.connection
-
-module.exports = db
-
+module.exports = CHOSEN_DB_MANAGER;

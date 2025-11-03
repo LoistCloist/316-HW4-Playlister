@@ -1,5 +1,5 @@
-const auth = require('../auth')
-const User = require('../models/user-model')
+const auth = require('../../auth')
+const db = require('../../db');
 const bcrypt = require('bcryptjs')
 
 getLoggedIn = async (req, res) => {
